@@ -1,1 +1,1 @@
-![](http://www.kpu.ac.kr)
+[한국산업기술대햑교](www.kpu.ac.kr)
