@@ -1,1 +1,0 @@
-[Google Issue](https://github.com/google/or-tools/issues)
